@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- The same look the app had before (Android's light theme without a title bar), plus the start screen:
+         plain blue with the white mark. The start screen part is used by Android 12 and newer; older phones ignore it. -->
+    <style name="Theme.StreamSniffer" parent="@android:style/Theme.DeviceDefault.Light.NoActionBar">
+        <item name="android:windowSplashScreenBackground">@color/splash_background</item>
+        <item name="android:windowSplashScreenAnimatedIcon">@drawable/ic_stream_foreground</item>
+    </style>
+</resources>

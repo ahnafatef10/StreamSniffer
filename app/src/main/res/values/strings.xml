@@ -1,0 +1,38 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Retry failed downloads -->
+    <string name="action_back">Back</string>
+    <string name="retry_section_other">OTHER</string>
+    <string name="retry_title">Retry failed downloads</string>
+    <string name="retry_mode_automatic">Automatic</string>
+    <string name="retry_mode_manual">Manual</string>
+    <string name="retry_mode_custom">Customize</string>
+    <string name="retry_summary_custom">Customize · %1$s</string>
+    <plurals name="retry_times">
+        <item quantity="one">%d time</item>
+        <item quantity="other">%d times</item>
+    </plurals>
+    <plurals name="retry_unit">
+        <item quantity="one">time</item>
+        <item quantity="other">times</item>
+    </plurals>
+    <string name="retry_intro">Choose what happens when a download fails.</string>
+    <string name="retry_auto_desc">Keeps retrying until the download finishes.</string>
+    <string name="retry_manual_desc">No automatic retries. Tap Retry on the Downloads page.</string>
+    <string name="retry_custom_desc">Pick how many times the app retries.</string>
+    <string name="retry_up_to">Retry up to</string>
+    <string name="retry_hint">Swipe or tap a number · %1$d to %2$d</string>
+    <string name="retry_preview">PREVIEW</string>
+    <string name="retry_sample_name">Stream_0214.mp4</string>
+    <string name="retry_attempt">Retrying · attempt %1$d</string>
+    <string name="retry_attempt_of">Retrying · attempt %1$d of %2$d</string>
+    <string name="retry_sample_failed">Failed · Connection lost</string>
+    <string name="retry_button">Retry</string>
+    <string name="retry_caption_auto">Keeps trying until the file is saved.</string>
+    <string name="retry_caption_manual">Stays failed until you tap Retry on the Downloads page.</string>
+    <plurals name="retry_caption_custom">
+        <item quantity="one">Stops after %d try, then waits for you to tap Retry.</item>
+        <item quantity="other">Stops after %d tries, then waits for you to tap Retry.</item>
+    </plurals>
+    <string name="retry_waiting_network">Waiting for network</string>
+</resources>
